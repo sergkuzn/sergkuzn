@@ -7,17 +7,12 @@ I'm an ML Engineer / Data Scientist with 5+ years of experience in applied machi
 
 <table>
   <tr>
-    <td width="260" align="left">Project</td>
-    <td width="360" align="left">Description</td>
-    <td width="280" align="left">Technologies</td>
+    <td colspan="3" align="center"><strong>Tools</strong></td>
   </tr>
   <tr>
-    <td colspan="3" align="center"><h3>Tools</h3></td>
-  </tr>
-  <tr>
-    <td><img src="assets/maintained.svg" width="9" alt="Maintained"> <a href="https://github.com/sergkuzn/campfin">Campfin</a></td>
-    <td>Collaborative, offline-capable workcamp budget tracker.</td>
-    <td><code>Web App</code> <code>Offline-first</code> <code>PWA</code></td>
+    <td width="260"><img src="assets/maintained.svg" width="9" alt="Maintained"> <a href="https://github.com/sergkuzn/campfin">Campfin</a></td>
+    <td width="360">Collaborative, offline-capable workcamp budget tracker.</td>
+    <td width="280"><code>Web App</code> <code>Offline-first</code> <code>PWA</code></td>
   </tr>
   <tr>
     <td><img src="assets/development.svg" width="9" alt="In development"> KeyWiz</td>
@@ -30,7 +25,7 @@ I'm an ML Engineer / Data Scientist with 5+ years of experience in applied machi
     <td>—</td>
   </tr>
   <tr>
-    <td colspan="3" align="center"><h3>Hackathons</h3></td>
+    <td colspan="3" align="center"><strong>Hackathons</strong></td>
   </tr>
   <tr>
     <td><img src="assets/completed.svg" width="9" alt="Completed / Inactive"> <a href="https://github.com/sergkuzn/ai-makers-2026-procurement-agent">mAlkers - Procurement Agent</a></td>
@@ -43,7 +38,7 @@ I'm an ML Engineer / Data Scientist with 5+ years of experience in applied machi
     <td><code>FastAPI</code> <code>React</code> <code>MCP</code> <code>ElevenLabs</code></td>
   </tr>
   <tr>
-    <td colspan="3" align="center"><h3>Kaggle</h3></td>
+    <td colspan="3" align="center"><strong>Kaggle</strong></td>
   </tr>
   <tr>
     <td><img src="assets/completed.svg" width="9" alt="Completed / Inactive"> <a href="https://github.com/sergkuzn/kaggle-solar-segmentation-2026-public">Solar Filament Segmentation</a></td>
@@ -51,7 +46,7 @@ I'm an ML Engineer / Data Scientist with 5+ years of experience in applied machi
     <td><code>U-Net</code> <code>LightGBM</code> <code>Computer Vision</code></td>
   </tr>
   <tr>
-    <td colspan="3" align="center"><h3>Other</h3></td>
+    <td colspan="3" align="center"><strong>Other</strong></td>
   </tr>
   <tr>
     <td><img src="assets/completed.svg" width="9" alt="Completed / Inactive"> <a href="https://github.com/sergkuzn/prot-kmer-assembly">Protein K-mer Assembly</a></td>

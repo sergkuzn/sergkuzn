@@ -1,16 +1,88 @@
-## Hi there 👋
 
-<!--
-**sergkuzn/sergkuzn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Sergei Kuznetsov
 
-Here are some ideas to get you started:
+I'm an ML Engineer / Data Scientist with 5+ years of experience in applied machine learning and software engineering. Particularly interested in AI engineering, agentic systems and building practical software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+
+<table>
+  <tr>
+    <th width="260" align="left">Project</th>
+    <th width="360" align="left">Description</th>
+    <th width="280" align="left">Technologies</th>
+  </tr>
+  <tr>
+    <td>
+      <a href="CAMPFIN_URL">Campfin</a><br>
+      <sub>🟢 Maintained</sub>
+    </td>
+    <td>Collaborative, offline-capable workcamp budget tracker.</td>
+    <td><code>Web App</code> <code>Offline-first</code> <code>PWA</code></td>
+  </tr>
+  <tr>
+    <td>
+      KeyWiz<br>
+      <sub>○ Coming soon</sub>
+    </td>
+    <td><i>In development.</i></td>
+    <td>—</td>
+  </tr>
+  <tr>
+    <td>
+      WFSK<br>
+      <sub>○ Coming soon</sub>
+    </td>
+    <td><i>In development.</i></td>
+    <td>—</td>
+  </tr>
+</table>
+
+## Hackathons
+
+<table>
+  <tr>
+    <th width="260" align="left">Project</th>
+    <th width="360" align="left">Description</th>
+    <th width="280" align="left">Technologies</th>
+  </tr>
+  <tr>
+    <td><a href="PROCUREMENT_URL">mAlkers - Procurement Agent</a></td>
+    <td>Agentic procurement automation and supplier negotiation.</td>
+    <td><code>Python</code> <code>Agents</code> <code>Voice AI</code> <code>Telegram</code></td>
+  </tr>
+  <tr>
+    <td><a href="HACKATUM_URL">HackaTUM 2026 - SIXT</a></td>
+    <td>Conversational AI-powered car rental platform.</td>
+    <td><code>FastAPI</code> <code>React</code> <code>MCP</code> <code>ElevenLabs</code></td>
+  </tr>
+</table>
+
+## Kaggle
+
+<table>
+  <tr>
+    <th width="260" align="left">Project</th>
+    <th width="360" align="left">Description</th>
+    <th width="280" align="left">Technologies</th>
+  </tr>
+  <tr>
+    <td><a href="SOLAR_FILAMENT_URL">Solar Filament Segmentation</a></td>
+    <td>End-to-end solar filament instance segmentation pipeline.</td>
+    <td><code>U-Net</code> <code>LightGBM</code> <code>Computer Vision</code></td>
+  </tr>
+</table>
+
+## Other
+
+<table>
+  <tr>
+    <th width="260" align="left">Project</th>
+    <th width="360" align="left">Description</th>
+    <th width="280" align="left">Technologies</th>
+  </tr>
+  <tr>
+    <td><a href="PROTEIN_KMER_URL">Protein K-mer Assembly</a></td>
+    <td>Protein sequence assembly algorithms and bioinformatics tooling.</td>
+    <td><code>Python</code> <code>Bioinformatics</code> <code>Algorithms</code> <code>Selenium</code></td>
+  </tr>
+</table>

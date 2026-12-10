@@ -38,7 +38,7 @@ I'm an ML Engineer / Data Scientist with 5+ years of experience in applied machi
     <td><code>FastAPI</code> <code>React</code> <code>MCP</code> <code>ElevenLabs</code></td>
   </tr>
   <tr>
-    <td><img src="assets/completed.svg" width="9" alt="Completed / Inactive"> <a href="https://github.com/sergkuzn/ccm2026-vergabekompass">CCHMUC 2026 - Vergabekompass</a></td>
+    <td><img src="assets/completed.svg" width="9" alt="Completed / Inactive"> <a href="https://github.com/sergkuzn/cchmuc2026-vergabekompass">CCHMUC 2026 - Vergabekompass</a></td>
     <td>Flags speculative bids and tender gaps in public construction procurement.</td>
     <td><code>FastAPI</code> <code>Next.js</code> <code>Claude API</code> <code>GovTech</code></td>
   </tr>

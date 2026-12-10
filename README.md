@@ -28,7 +28,7 @@ I'm an ML Engineer / Data Scientist with 5+ years of experience in applied machi
     <td colspan="3" align="center"><strong>Hackathons</strong></td>
   </tr>
   <tr>
-    <td><img src="assets/completed.svg" width="9" alt="Completed / Inactive"> <a href="https://github.com/sergkuzn/ai-makers-2026-procurement-agent">mAlkers - Procurement Agent</a></td>
+    <td><img src="assets/completed.svg" width="9" alt="Completed / Inactive"> <a href="https://github.com/sergkuzn/ai-makers-2026-procurement-agent">mAlkers 2026 - Procurement Agent</a></td>
     <td>Agentic procurement automation and supplier negotiation.</td>
     <td><code>Python</code> <code>Agents</code> <code>Voice AI</code> <code>Telegram</code></td>
   </tr>
@@ -36,6 +36,11 @@ I'm an ML Engineer / Data Scientist with 5+ years of experience in applied machi
     <td><img src="assets/completed.svg" width="9" alt="Completed / Inactive"> <a href="https://github.com/sergkuzn/hackatum2026-sixt">HackaTUM 2026 - SIXT</a></td>
     <td>Conversational AI-powered car rental platform.</td>
     <td><code>FastAPI</code> <code>React</code> <code>MCP</code> <code>ElevenLabs</code></td>
+  </tr>
+  <tr>
+    <td><img src="assets/completed.svg" width="9" alt="Completed / Inactive"> <a href="https://github.com/sergkuzn/ccm2026-vergabekompass">CCHMUC 2026 - Vergabekompass</a></td>
+    <td>Flags speculative bids and tender gaps in public construction procurement.</td>
+    <td><code>FastAPI</code> <code>Next.js</code> <code>Claude API</code> <code>GovTech</code></td>
   </tr>
   <tr>
     <td colspan="3" align="center"><strong>Kaggle</strong></td>

@@ -1,7 +1,7 @@
 
 # Sergei Kuznetsov
 
-I'm an ML Engineer / Data Scientist with 5+ years of experience in applied machine learning and software engineering. Particularly interested in AI engineering, agentic systems and building practical software solutions.
+I'm an ML Engineer / Data Scientist with 5+ years of experience in applied machine learning and software engineering. I work at the intersection of data science, ML engineering, and modern AI development, with a focus on practical solutions.
 
 ## Public projects
 
